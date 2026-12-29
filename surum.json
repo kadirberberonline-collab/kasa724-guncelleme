@@ -1,4 +1,4 @@
 {
- "veri": "{\"urun\":\"kasa724\",\"surum\":\"2.11.9\",\"url\":\"https://github.com/kadirberberonline-collab/kasa724-guncelleme/releases/download/v2.11.9/Kasa724_Kurulum_2.11.9.exe\",\"sha256\":\"3da161f0bca3c830a2e77e00db3a36831d1aa0a8f7099441dc565b906f1f6e3f\",\"notlar\":\"Paketler ve hesap bilgileri artık tubeka.com üzerinden kendiliğinden güncellenir.\",\"tarih\":\"2026-12-24\"}",
- "imza": "qvgOU6FdLTL5YxjOmcz17MeIn0xbPdXHCdKe1cg4LB69N1kt1qlIyzR4QC6Hxe5pI1O2hSJfLuQ60i1Y6ND09Q"
+ "veri": "{\"urun\":\"kasa724\",\"surum\":\"2.13.11\",\"url\":\"https://github.com/kadirberberonline-collab/kasa724-guncelleme/releases/download/v2.13.11/Kasa724_Kurulum_2.13.11.exe\",\"sha256\":\"3af07bdf8e6fe057c31da21007fc4530e337bbe7cfd2d3c9e0413abfd75a3690\",\"notlar\":\"Yeni: Ayarlar penceresi, Kilitle düğmesi, yedek klasörlerinin tam yolu ve müşteriye para iadesi (Elit).\",\"tarih\":\"2026-12-29\"}",
+ "imza": "bbHm8RF0tG1pQHJ6ALU_ZVEhYJKd8s8gKUI5jYJM7BFkI_bgIVAuZmdz9euqk-snck617hPU28AYdp2FCSjC2A"
 }
